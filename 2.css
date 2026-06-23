@@ -1,0 +1,62 @@
+body {
+    font-family: 'Dancing Script', cursive;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+    position: relative;
+
+    background-image: url('B2.jpg'); 
+    background-size: cover;                     
+    background-position: center;            
+    background-repeat: no-repeat;               
+    background-attachment: fixed;
+}
+.romantic-button {
+    position: absolute;
+    bottom: 200px; 
+    left: 43%; 
+    transform: translateX(-50%); 
+    display: block;
+    background-color: #000000; 
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px; 
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: 0.3s; 
+}
+.romantic-button:hover {
+    transform: translateX(-50%) scale(0.95);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: 0.1s;
+}
+.kesemsem-button {
+    position: absolute;
+    bottom: 200px; 
+    left: 57%; 
+    transform: translateX(-50%); 
+    display: block;
+    background-color: #000000; 
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px; 
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: 0.3s; 
+}
+.kesemsem-button:hover {
+    transform: translateX(-50%) scale(0.95);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: 0.1s;
+}
